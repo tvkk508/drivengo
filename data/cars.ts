@@ -55,12 +55,12 @@ export const cars: Car[] = [
     media: [
       {
         type: 'image',
-        src: '/cars/land-cruiser-300/main.webp',
+        src: '/cars/land-cruiser-300/main1.jpg',
         alt: 'Toyota Land Cruiser 300 - главное фото',
       },
       {
         type: 'image',
-        src: '/cars/land-cruiser-300/main.webp',
+        src: '/cars/land-cruiser-300/main2.jpg',
         alt: 'Toyota Land Cruiser 300 - дополнительное фото',
       },
       {
