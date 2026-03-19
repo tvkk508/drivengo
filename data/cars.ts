@@ -51,7 +51,7 @@ export const cars: Car[] = [
       'Максимальная комплектация.',
     ],
     featuredBadge: 'Максимальная комплектация',
-    heroImage: '/cars/land-cruiser-300/main.webp',
+    heroImage: '/cars/land-cruiser-300/main.png',
     media: [
       {
         type: 'image',
